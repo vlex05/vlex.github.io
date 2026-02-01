@@ -8,6 +8,7 @@
     "render": "remotion render CompoundInterest out/video.mp4"
   },
   "dependencies": {
+    "@playwright/test": "^1.58.1",
     "@remotion/cli": "4.0.414",
     "react": "18.3.1",
     "react-dom": "18.3.1",
